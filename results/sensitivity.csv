@@ -1,0 +1,6 @@
+capacity_factor,edd_cost_eur,milp_cost_eur,milp_status,edd_weeks_late,milp_weeks_late,milp_overtime_h,runtime_s
+0.7,35877,17897,Optimal,12,16,22,11.5
+0.75,17363,9650,Optimal,6,9,0,7.7
+0.8,12652,4240,Optimal,3,4,0,3.6
+0.9,0,0,Optimal,0,0,0,0.1
+1.0,0,0,Optimal,0,0,0,0.2
